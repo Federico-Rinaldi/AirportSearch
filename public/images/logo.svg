@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+        width="330"
+        height="350"
+        viewBox="0 0 600 150"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+        role="img"
+        aria-labelledby="title desc"
+>
+    <title id="title">AirportSearch logo</title>
+    <desc id="desc">Stylized magnifying glass with airplane and pin, followed by the word AirportSearch.</desc>
+
+    <defs>
+        <!-- gradients -->
+        <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0%" stop-color="#0077FF"/>
+            <stop offset="100%" stop-color="#00C2FF"/>
+        </linearGradient>
+
+        <linearGradient id="g2" x1="0" x2="1" y1="0" y2="0">
+            <stop offset="0%" stop-color="#0B6E4F"/>
+            <stop offset="100%" stop-color="#22C55E"/>
+        </linearGradient>
+
+        <!-- subtle shadow for icon -->
+        <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.18"/>
+        </filter>
+
+        <!-- airplane silhouette path for reuse -->
+        <path id="airplane" d="M18 6 L30 6 L34 10 L34 11 L30.5 12 L34 14 L34 15 L30 16 L18 16 L18 20 L16 20 L16 16 L6 16 L6 14 L16 12 L6 10 L6 8 L16 8 L16 4 L18 4 Z"/>
+    </defs>
+
+    <!-- Background (transparent) -->
+
+    <!-- Icon group: magnifier + pin + airplane -->
+    <g transform="translate(28,28)" filter="url(#shadow)">
+        <!-- magnifying glass circle -->
+        <g transform="translate(0,0)">
+            <circle cx="64" cy="64" r="52" fill="url(#g1)"/>
+            <!-- inner white ring -->
+            <circle cx="64" cy="64" r="42" fill="#ffffff"/>
+            <!-- small airport pin (overlapping) -->
+            <g transform="translate(64,24)">
+                <!-- pin body -->
+                <path d="M0 0 C7 0 12 5 12 12 C12 22 0 36 0 36 C0 36 -12 22 -12 12 C-12 5 -7 0 0 0 Z" fill="url(#g2)" transform="translate(0,6) scale(0.9)"/>
+                <!-- center circle -->
+                <circle cx="0" cy="14" r="4.5" fill="#fff"/>
+            </g>
+        </g>
+
+        <!-- magnifier handle -->
+        <rect x="106" y="106" width="14" height="50" rx="7" transform="rotate(45 113 131)" fill="#444" opacity="0.9"/>
+
+        <!-- airplane silhouette centered inside white circle -->
+        <g transform="translate(64,64) scale(1.2) translate(-18,-10)" fill="#0b1720">
+            <use xlink:href="#airplane" />
+        </g>
+    </g>
+
+    <!-- Wordmark -->
+    <g transform="translate(170,60)">
+        <!-- "Airport" in bold dark color -->
+        <text x="0" y="36" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="36" font-weight="700" fill="#0b1720">
+            Airport
+        </text>
+
+        <!-- "Search" with gradient -->
+        <text x="122" y="36" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="36" font-weight="700" fill="url(#g1)">
+            Search
+        </text>
+
+        <!-- Tagline / SEO short line -->
+        <text x="0" y="70" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" fill="#445058" font-weight="500">
+            Fast global airport data by city or ICAO code
+        </text>
+    </g>
+
+    <!-- optional small accent: runway-like stripes under icon -->
+    <g transform="translate(34,138) rotate(-10)" opacity="0.12">
+        <rect x="0" y="0" width="120" height="6" rx="3" fill="#000"/>
+        <rect x="132" y="0" width="80" height="6" rx="3" fill="#000"/>
+    </g>
+</svg>
